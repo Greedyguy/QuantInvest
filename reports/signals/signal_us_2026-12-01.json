@@ -3,69 +3,69 @@
   "strategy": "multi_allocator_plus_safe_etf_kqm",
   "signal_mode": "eod_fixed",
   "targets": {
-    "BRK-B": 0.0770094550971688,
-    "WMT": 0.06477753131458769,
-    "PG": 0.006213013588243503,
+    "BRK-B": 0.07700945521899623,
+    "WMT": 0.06477753137829705,
+    "PG": 0.006213013402706741,
     "__CASH__": 0.852
   },
   "ref_prices": {
-    "BRK-B": 575.77001953125,
-    "WMT": 127.08999633789062,
-    "PG": 171.7949981689453
+    "BRK-B": 573.719970703125,
+    "WMT": 127.3499984741211,
+    "PG": 172.02000427246094
   },
   "style_attribution": {
     "signal_date": "2026-12-01",
     "style_context": {},
     "strategy_weights": {
-      "etf_defensive_safe": 0.466526798308525,
-      "kqm_small_cap_v22_short": 0.23681605915252463,
-      "k200_trend_sleeve": 0.10697012731325768,
-      "kqm": 0.08853055856450472,
-      "hybrid_portfolio_v2_4": 0.04717375649894864,
-      "k200_mean_rev": 0.03743954455964019,
-      "kqm_small_cap_v22": 0.016543155602599256
+      "etf_defensive_safe": 0.466526796511922,
+      "kqm_small_cap_v22_short": 0.23681605792681112,
+      "k200_trend_sleeve": 0.10697012096926746,
+      "kqm": 0.08853057393001484,
+      "hybrid_portfolio_v2_4": 0.04717375370125308,
+      "k200_mean_rev": 0.037439542339243605,
+      "kqm_small_cap_v22": 0.016543154621487803
     },
     "target_style_sums": {
-      "small_cap": 0.148
+      "small_cap": 0.14800000000000002
     },
     "cash_weight": 0.852,
     "targets": [
       {
         "ticker": "BRK-B",
-        "weight": 0.0770094550971688,
+        "weight": 0.07700945521899623,
         "style": "small_cap",
-        "price": 575.77001953125,
+        "price": 573.719970703125,
         "market_cap": null,
-        "avg_value20": 3039424317.4373655
+        "avg_value20": 3097062178.48114
       },
       {
         "ticker": "WMT",
-        "weight": 0.06477753131458769,
+        "weight": 0.06477753137829705,
         "style": "small_cap",
-        "price": 127.08999633789062,
+        "price": 127.3499984741211,
         "market_cap": null,
-        "avg_value20": 3174105880.6559753
+        "avg_value20": 3259819256.967163
       },
       {
         "ticker": "PG",
-        "weight": 0.006213013588243503,
+        "weight": 0.006213013402706741,
         "style": "small_cap",
-        "price": 171.7949981689453,
+        "price": 172.02000427246094,
         "market_cap": null,
-        "avg_value20": 1615773880.5258155
+        "avg_value20": 1652693042.7227783
       }
     ]
   },
   "decision_context": {
     "signal_date": "2026-12-01",
     "regime": {
-      "close": 7409.240234375,
-      "ma60": 7591.564672851562,
-      "mom5": 0.023775911628094004,
-      "mom20": -0.017524553753962446,
-      "mom1m": -0.022536677603937072,
-      "mom3m": -0.02912020544042704,
-      "vol20": 0.3221007525762822
+      "close": 7404.2001953125,
+      "ma60": 7591.4806722005205,
+      "mom5": 0.02307950141292614,
+      "mom20": -0.018192869866059058,
+      "mom1m": -0.023201584284136323,
+      "mom3m": -0.029780633761656294,
+      "vol20": 0.3218422467407849
     },
     "exposure": {
       "base": 0.3,
@@ -73,7 +73,7 @@
       "stress_baseline": 0.198,
       "final": 0.198,
       "stress_level": 1,
-      "fast_signal": -0.004759937859713181,
+      "fast_signal": -0.0047599458688890595,
       "recovery": {
         "mode": "shadow",
         "candidate": 0.198,
@@ -82,19 +82,19 @@
         "confirmed": false,
         "confirmation_count": 0,
         "shock": false,
-        "rebound_20d": 0.001744305936986823,
-        "return_5d": 0.0006224338215654601,
-        "return_10d": -0.008386537275333006,
+        "rebound_20d": 0.001568839905065067,
+        "return_5d": 0.0004471632210729659,
+        "return_10d": -0.008560233317845167,
         "vol_easing": true
       }
     }
   },
   "meta": {
     "start_date": "2020-01-01",
-    "generated_at": "2026-12-01T20:15:09.307541",
-    "git_revision": "2825870ec33e67106a617e177d122ea4345885ab",
+    "generated_at": "2026-12-03T01:26:23.323921",
+    "git_revision": "b380247d988b11b7a9f10377d22ed82db7c3a0a3",
     "data_as_of": {
-      "primary_index": "2026-12-01",
+      "primary_index": "2026-12-02",
       "secondary_index": null,
       "universe_latest_min": "2026-12-01",
       "universe_latest_max": "2026-12-01",
