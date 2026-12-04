@@ -1,0 +1,111 @@
+{
+  "signal_date": "2026-12-03",
+  "strategy": "multi_allocator_plus_safe_etf_kqm",
+  "signal_mode": "eod_fixed",
+  "targets": {
+    "BRK-B": 0.07114596869113451,
+    "WMT": 0.07028909353390572,
+    "PG": 0.06915836909484224,
+    "__CASH__": 0.7894065686801175
+  },
+  "ref_prices": {
+    "BRK-B": 574.4600219726562,
+    "WMT": 126.04000091552734,
+    "PG": 175.14999389648438
+  },
+  "style_attribution": {
+    "signal_date": "2026-12-03",
+    "style_context": {},
+    "strategy_weights": {
+      "etf_defensive_safe": 0.5019558986380904,
+      "kqm_small_cap_v22_short": 0.18079550940302705,
+      "k200_trend_sleeve": 0.11256402084668062,
+      "kqm": 0.09431076433461186,
+      "hybrid_portfolio_v2_4": 0.052600618126587534,
+      "k200_mean_rev": 0.03939740729633823,
+      "kqm_small_cap_v22": 0.01837578135466441
+    },
+    "target_style_sums": {
+      "small_cap": 0.21059343131988248
+    },
+    "cash_weight": 0.7894065686801175,
+    "targets": [
+      {
+        "ticker": "BRK-B",
+        "weight": 0.07114596869113451,
+        "style": "small_cap",
+        "price": 574.4600219726562,
+        "market_cap": null,
+        "avg_value20": 2987106284.2755127
+      },
+      {
+        "ticker": "WMT",
+        "weight": 0.07028909353390572,
+        "style": "small_cap",
+        "price": 126.04000091552734,
+        "market_cap": null,
+        "avg_value20": 3236594132.549553
+      },
+      {
+        "ticker": "PG",
+        "weight": 0.06915836909484224,
+        "style": "small_cap",
+        "price": 175.14999389648438,
+        "market_cap": null,
+        "avg_value20": 1622794981.5592957
+      }
+    ]
+  },
+  "decision_context": {
+    "signal_date": "2026-12-03",
+    "regime": {
+      "close": 7405.97998046875,
+      "ma60": 7583.103336588541,
+      "mom5": 0.03107434753516447,
+      "mom20": -0.036760840360277824,
+      "mom1m": -0.021527502350148553,
+      "mom3m": -0.044107224223891794,
+      "vol20": 0.31540906230786353
+    },
+    "exposure": {
+      "base": 0.35,
+      "after_stress": 0.23099999999999998,
+      "stress_baseline": 0.23099999999999998,
+      "final": 0.23099999999999998,
+      "stress_level": 1,
+      "fast_signal": -0.007314204211238184,
+      "recovery": {
+        "mode": "shadow",
+        "candidate": 0.23099999999999998,
+        "recovery_rung": 0,
+        "recovery_anchor": null,
+        "confirmed": false,
+        "confirmation_count": 0,
+        "shock": false,
+        "rebound_20d": 0.001826463282372126,
+        "return_5d": -0.0016413213261119441,
+        "return_10d": -0.0018578315480127783,
+        "vol_easing": true
+      }
+    }
+  },
+  "meta": {
+    "start_date": "2020-01-01",
+    "generated_at": "2026-12-04T03:48:15.397830",
+    "git_revision": "75912ceece869c061aba88867f19d58adbcf514b",
+    "data_as_of": {
+      "primary_index": "2026-12-03",
+      "secondary_index": null,
+      "universe_latest_min": "2026-12-03",
+      "universe_latest_max": "2026-12-03",
+      "target_securities": {
+        "BRK-B": "2026-12-03",
+        "WMT": "2026-12-03",
+        "PG": "2026-12-03"
+      }
+    },
+    "max_security_weight": 0.3,
+    "target_turnover_cap": 0.25,
+    "stress_recovery_mode": "shadow"
+  }
+}
