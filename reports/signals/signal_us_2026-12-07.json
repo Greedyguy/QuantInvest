@@ -1,0 +1,155 @@
+{
+  "signal_date": "2026-12-07",
+  "strategy": "multi_allocator_plus_safe_etf_kqm",
+  "signal_mode": "eod_fixed",
+  "targets": {
+    "PG": 0.06234469296154094,
+    "WMT": 0.029074215377958262,
+    "BRK-B": 0.02725991475584072,
+    "HD": 0.02177247435866225,
+    "V": 0.020363311978893656,
+    "DHR": 0.01828756843604371,
+    "MA": 0.001897822131060452,
+    "__CASH__": 0.819
+  },
+  "ref_prices": {
+    "PG": 176.77000427246094,
+    "WMT": 125.72000122070312,
+    "BRK-B": 576.280029296875,
+    "HD": 352.20001220703125,
+    "V": 433.55999755859375,
+    "DHR": 233.3000030517578,
+    "MA": 674.5499877929688
+  },
+  "style_attribution": {
+    "signal_date": "2026-12-07",
+    "style_context": {},
+    "strategy_weights": {
+      "etf_defensive_safe": 0.5016317765258551,
+      "kqm_small_cap_v22_short": 0.18079153456973585,
+      "k200_trend_sleeve": 0.11150593772349583,
+      "kqm": 0.09345072551003403,
+      "hybrid_portfolio_v2_4": 0.05427314115003335,
+      "k200_mean_rev": 0.03902707820322354,
+      "kqm_small_cap_v22": 0.019319806317622302
+    },
+    "target_style_sums": {
+      "small_cap": 0.181
+    },
+    "cash_weight": 0.819,
+    "targets": [
+      {
+        "ticker": "PG",
+        "weight": 0.06234469296154094,
+        "style": "small_cap",
+        "price": 176.77000427246094,
+        "market_cap": null,
+        "avg_value20": 1558776002.5434113
+      },
+      {
+        "ticker": "WMT",
+        "weight": 0.029074215377958262,
+        "style": "small_cap",
+        "price": 125.72000122070312,
+        "market_cap": null,
+        "avg_value20": 3077784416.0440826
+      },
+      {
+        "ticker": "BRK-B",
+        "weight": 0.02725991475584072,
+        "style": "small_cap",
+        "price": 576.280029296875,
+        "market_cap": null,
+        "avg_value20": 2768563345.4052734
+      },
+      {
+        "ticker": "HD",
+        "weight": 0.02177247435866225,
+        "style": "small_cap",
+        "price": 352.20001220703125,
+        "market_cap": null,
+        "avg_value20": 1756376112.6686096
+      },
+      {
+        "ticker": "V",
+        "weight": 0.020363311978893656,
+        "style": "small_cap",
+        "price": 433.55999755859375,
+        "market_cap": null,
+        "avg_value20": 2729382502.6649475
+      },
+      {
+        "ticker": "DHR",
+        "weight": 0.01828756843604371,
+        "style": "small_cap",
+        "price": 233.3000030517578,
+        "market_cap": null,
+        "avg_value20": 711411815.1727295
+      },
+      {
+        "ticker": "MA",
+        "weight": 0.001897822131060452,
+        "style": "small_cap",
+        "price": 674.5499877929688,
+        "market_cap": null,
+        "avg_value20": 1826451171.5292358
+      }
+    ]
+  },
+  "decision_context": {
+    "signal_date": "2026-12-07",
+    "regime": {
+      "close": 7222.5400390625,
+      "ma60": 7570.952164713542,
+      "mom5": -0.016636410287536818,
+      "mom20": -0.020919446360488148,
+      "mom1m": -0.017839918212211425,
+      "mom3m": -0.05877093945423739,
+      "vol20": 0.2810222459670754
+    },
+    "exposure": {
+      "base": 0.3,
+      "after_stress": 0.198,
+      "stress_baseline": 0.198,
+      "final": 0.198,
+      "stress_level": 1,
+      "fast_signal": -0.006972820773576527,
+      "recovery": {
+        "mode": "shadow",
+        "candidate": 0.198,
+        "recovery_rung": 0,
+        "recovery_anchor": null,
+        "confirmed": false,
+        "confirmation_count": 0,
+        "shock": false,
+        "rebound_20d": 0.002423661895968321,
+        "return_5d": -0.000505256172533497,
+        "return_10d": 0.002423661895968321,
+        "vol_easing": true
+      }
+    }
+  },
+  "meta": {
+    "start_date": "2020-01-01",
+    "generated_at": "2026-12-08T13:53:06.459145",
+    "git_revision": "e558bc8e5337cb6cf868194037b8c4df77694211",
+    "data_as_of": {
+      "primary_index": "2026-12-07",
+      "secondary_index": null,
+      "universe_latest_min": "2026-12-07",
+      "universe_latest_max": "2026-12-07",
+      "target_securities": {
+        "PG": "2026-12-07",
+        "WMT": "2026-12-07",
+        "BRK-B": "2026-12-07",
+        "HD": "2026-12-07",
+        "V": "2026-12-07",
+        "DHR": "2026-12-07",
+        "MA": "2026-12-07"
+      }
+    },
+    "max_security_weight": 0.3,
+    "target_turnover_cap": 0.25,
+    "stress_recovery_mode": "shadow"
+  }
+}
