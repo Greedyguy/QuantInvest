@@ -1,0 +1,144 @@
+{
+  "signal_date": "2026-12-10",
+  "strategy": "multi_allocator_plus_safe_etf_kqm",
+  "signal_mode": "eod_fixed",
+  "targets": {
+    "PG": 0.06278059686207511,
+    "HD": 0.038105915821118386,
+    "V": 0.037003109006071386,
+    "DHR": 0.03229686072175663,
+    "MA": 0.005451107427894211,
+    "WMT": 0.005362410161084241,
+    "__CASH__": 0.819
+  },
+  "ref_prices": {
+    "PG": 174.08999633789062,
+    "HD": 342.7449951171875,
+    "V": 431.5799865722656,
+    "DHR": 224.5399932861328,
+    "MA": 666.3712768554688,
+    "WMT": 124.01000213623047
+  },
+  "style_attribution": {
+    "signal_date": "2026-12-10",
+    "style_context": {},
+    "strategy_weights": {
+      "etf_defensive_safe": 0.5000419502332127,
+      "kqm_small_cap_v22_short": 0.17913136846462957,
+      "k200_trend_sleeve": 0.11207674391998168,
+      "kqm": 0.09495030462101432,
+      "hybrid_portfolio_v2_4": 0.05688089493437942,
+      "k200_mean_rev": 0.03922686037199359,
+      "kqm_small_cap_v22": 0.01769187745478863
+    },
+    "target_style_sums": {
+      "small_cap": 0.18099999999999997
+    },
+    "cash_weight": 0.819,
+    "targets": [
+      {
+        "ticker": "PG",
+        "weight": 0.06278059686207511,
+        "style": "small_cap",
+        "price": 174.08999633789062,
+        "market_cap": null,
+        "avg_value20": 1485303854.3620238
+      },
+      {
+        "ticker": "HD",
+        "weight": 0.038105915821118386,
+        "style": "small_cap",
+        "price": 342.7449951171875,
+        "market_cap": null,
+        "avg_value20": 1687087314.3621216
+      },
+      {
+        "ticker": "V",
+        "weight": 0.037003109006071386,
+        "style": "small_cap",
+        "price": 431.5799865722656,
+        "market_cap": null,
+        "avg_value20": 2637986103.425679
+      },
+      {
+        "ticker": "DHR",
+        "weight": 0.03229686072175663,
+        "style": "small_cap",
+        "price": 224.5399932861328,
+        "market_cap": null,
+        "avg_value20": 658181060.1196907
+      },
+      {
+        "ticker": "MA",
+        "weight": 0.005451107427894211,
+        "style": "small_cap",
+        "price": 666.3712768554688,
+        "market_cap": null,
+        "avg_value20": 1742438859.1614594
+      },
+      {
+        "ticker": "WMT",
+        "weight": 0.005362410161084241,
+        "style": "small_cap",
+        "price": 124.01000213623047,
+        "market_cap": null,
+        "avg_value20": 2939110350.701484
+      }
+    ]
+  },
+  "decision_context": {
+    "signal_date": "2026-12-10",
+    "regime": {
+      "close": 7106.14990234375,
+      "ma60": 7552.015161132813,
+      "mom5": -0.040484862086546225,
+      "mom20": -0.0673584974581034,
+      "mom1m": -0.05515012953758924,
+      "mom3m": -0.07193829414861275,
+      "vol20": 0.2693873188513985
+    },
+    "exposure": {
+      "base": 0.3,
+      "after_stress": 0.198,
+      "stress_baseline": 0.198,
+      "final": 0.198,
+      "stress_level": 1,
+      "fast_signal": -0.004777239456139282,
+      "recovery": {
+        "mode": "shadow",
+        "candidate": 0.198,
+        "recovery_rung": 0,
+        "recovery_anchor": null,
+        "confirmed": false,
+        "confirmation_count": 0,
+        "shock": false,
+        "rebound_20d": 0.0,
+        "return_5d": -0.0023241936760715065,
+        "return_10d": -0.003920156414816023,
+        "vol_easing": true
+      }
+    }
+  },
+  "meta": {
+    "start_date": "2020-01-01",
+    "generated_at": "2026-12-10T17:34:03.483115",
+    "git_revision": "aba9bdb8b3f0acc10d0f2ae36d3b32bff87b6734",
+    "data_as_of": {
+      "primary_index": "2026-12-10",
+      "secondary_index": null,
+      "universe_latest_min": "2026-12-10",
+      "universe_latest_max": "2026-12-10",
+      "target_securities": {
+        "PG": "2026-12-10",
+        "HD": "2026-12-10",
+        "V": "2026-12-10",
+        "DHR": "2026-12-10",
+        "MA": "2026-12-10",
+        "WMT": "2026-12-10"
+      }
+    },
+    "max_security_weight": 0.3,
+    "target_turnover_cap": 0.25,
+    "stress_recovery_mode": "shadow"
+  }
+}
