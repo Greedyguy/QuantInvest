@@ -1,0 +1,144 @@
+{
+  "signal_date": "2026-12-11",
+  "strategy": "multi_allocator_plus_safe_etf_kqm",
+  "signal_mode": "eod_fixed",
+  "targets": {
+    "PG": 0.051582371025282236,
+    "HD": 0.03130198522351349,
+    "V": 0.03023107118509949,
+    "DHR": 0.02595741595399264,
+    "MA": 0.0044841601884436574,
+    "WMT": 0.0044429964236684695,
+    "__CASH__": 0.8520000000000001
+  },
+  "ref_prices": {
+    "PG": 174.3300018310547,
+    "HD": 349.0299987792969,
+    "V": 430.92498779296875,
+    "DHR": 222.00999450683594,
+    "MA": 663.2000122070312,
+    "WMT": 125.45999908447266
+  },
+  "style_attribution": {
+    "signal_date": "2026-12-11",
+    "style_context": {},
+    "strategy_weights": {
+      "etf_defensive_safe": 0.5003958678297751,
+      "kqm_small_cap_v22_short": 0.1791447059039715,
+      "k200_trend_sleeve": 0.11223413648203225,
+      "kqm": 0.09255994428586532,
+      "hybrid_portfolio_v2_4": 0.05811435035294671,
+      "k200_mean_rev": 0.03928194776871128,
+      "kqm_small_cap_v22": 0.018269047376697885
+    },
+    "target_style_sums": {
+      "small_cap": 0.148
+    },
+    "cash_weight": 0.8520000000000001,
+    "targets": [
+      {
+        "ticker": "PG",
+        "weight": 0.051582371025282236,
+        "style": "small_cap",
+        "price": 174.3300018310547,
+        "market_cap": null,
+        "avg_value20": 1505358365.2112114
+      },
+      {
+        "ticker": "HD",
+        "weight": 0.03130198522351349,
+        "style": "small_cap",
+        "price": 349.0299987792969,
+        "market_cap": null,
+        "avg_value20": 1691480512.8974
+      },
+      {
+        "ticker": "V",
+        "weight": 0.03023107118509949,
+        "style": "small_cap",
+        "price": 430.92498779296875,
+        "market_cap": null,
+        "avg_value20": 2633373659.320526
+      },
+      {
+        "ticker": "DHR",
+        "weight": 0.02595741595399264,
+        "style": "small_cap",
+        "price": 222.00999450683594,
+        "market_cap": null,
+        "avg_value20": 668930537.6262283
+      },
+      {
+        "ticker": "MA",
+        "weight": 0.0044841601884436574,
+        "style": "small_cap",
+        "price": 663.2000122070312,
+        "market_cap": null,
+        "avg_value20": 1750153784.3044617
+      },
+      {
+        "ticker": "WMT",
+        "weight": 0.0044429964236684695,
+        "style": "small_cap",
+        "price": 125.45999908447266,
+        "market_cap": null,
+        "avg_value20": 2959493799.1707435
+      }
+    ]
+  },
+  "decision_context": {
+    "signal_date": "2026-12-11",
+    "regime": {
+      "close": 7105.81982421875,
+      "ma60": 7542.156494140625,
+      "mom5": -0.026209150331170883,
+      "mom20": -0.0640877830967247,
+      "mom1m": -0.06740181832280323,
+      "mom3m": -0.06747526339542576,
+      "vol20": 0.2812739080214949
+    },
+    "exposure": {
+      "base": 0.18,
+      "after_stress": 0.18,
+      "stress_baseline": 0.18,
+      "final": 0.18,
+      "stress_level": 1,
+      "fast_signal": -0.004347515663834511,
+      "recovery": {
+        "mode": "shadow",
+        "candidate": 0.18,
+        "recovery_rung": 0,
+        "recovery_anchor": null,
+        "confirmed": false,
+        "confirmation_count": 0,
+        "shock": false,
+        "rebound_20d": 0.0,
+        "return_5d": -0.0030324445933980204,
+        "return_10d": -0.005034170714614761,
+        "vol_easing": true
+      }
+    }
+  },
+  "meta": {
+    "start_date": "2020-01-01",
+    "generated_at": "2026-12-11T18:56:25.699951",
+    "git_revision": "e400668a29798ff81f9259a4d3e2a7d5bf45b841",
+    "data_as_of": {
+      "primary_index": "2026-12-11",
+      "secondary_index": null,
+      "universe_latest_min": "2026-12-11",
+      "universe_latest_max": "2026-12-11",
+      "target_securities": {
+        "PG": "2026-12-11",
+        "HD": "2026-12-11",
+        "V": "2026-12-11",
+        "DHR": "2026-12-11",
+        "MA": "2026-12-11",
+        "WMT": "2026-12-11"
+      }
+    },
+    "max_security_weight": 0.3,
+    "target_turnover_cap": 0.25,
+    "stress_recovery_mode": "shadow"
+  }
+}
