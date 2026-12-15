@@ -1,0 +1,144 @@
+{
+  "signal_date": "2026-12-15",
+  "strategy": "multi_allocator_plus_safe_etf_kqm",
+  "signal_mode": "eod_fixed",
+  "targets": {
+    "PG": 0.04535747711971773,
+    "HD": 0.02788511502146064,
+    "V": 0.027253106567357233,
+    "DHR": 0.023652110348297284,
+    "MA": 0.0029486666282111385,
+    "WMT": 0.002903524314955994,
+    "__CASH__": 0.87
+  },
+  "ref_prices": {
+    "PG": 171.83999633789062,
+    "HD": 330.3399963378906,
+    "V": 417.05999755859375,
+    "DHR": 221.92999267578125,
+    "MA": 639.8800048828125,
+    "WMT": 120.36000061035156
+  },
+  "style_attribution": {
+    "signal_date": "2026-12-15",
+    "style_context": {},
+    "strategy_weights": {
+      "etf_defensive_safe": 0.5004121905108311,
+      "kqm_small_cap_v22_short": 0.1809396555588222,
+      "k200_trend_sleeve": 0.11346153953844088,
+      "kqm": 0.08912120785281127,
+      "hybrid_portfolio_v2_4": 0.05745762562152395,
+      "k200_mean_rev": 0.039711538838454304,
+      "kqm_small_cap_v22": 0.018896242079116426
+    },
+    "target_style_sums": {
+      "small_cap": 0.13
+    },
+    "cash_weight": 0.87,
+    "targets": [
+      {
+        "ticker": "PG",
+        "weight": 0.04535747711971773,
+        "style": "small_cap",
+        "price": 171.83999633789062,
+        "market_cap": null,
+        "avg_value20": 1504800275.657988
+      },
+      {
+        "ticker": "HD",
+        "weight": 0.02788511502146064,
+        "style": "small_cap",
+        "price": 330.3399963378906,
+        "market_cap": null,
+        "avg_value20": 1675768297.6782105
+      },
+      {
+        "ticker": "V",
+        "weight": 0.027253106567357233,
+        "style": "small_cap",
+        "price": 417.05999755859375,
+        "market_cap": null,
+        "avg_value20": 2832579258.7567077
+      },
+      {
+        "ticker": "DHR",
+        "weight": 0.023652110348297284,
+        "style": "small_cap",
+        "price": 221.92999267578125,
+        "market_cap": null,
+        "avg_value20": 718089860.58862
+      },
+      {
+        "ticker": "MA",
+        "weight": 0.0029486666282111385,
+        "style": "small_cap",
+        "price": 639.8800048828125,
+        "market_cap": null,
+        "avg_value20": 1867081473.0841308
+      },
+      {
+        "ticker": "WMT",
+        "weight": 0.002903524314955994,
+        "style": "small_cap",
+        "price": 120.36000061035156,
+        "market_cap": null,
+        "avg_value20": 3051933901.1647263
+      }
+    ]
+  },
+  "decision_context": {
+    "signal_date": "2026-12-15",
+    "regime": {
+      "close": 6893.4599609375,
+      "ma60": 7515.876326497396,
+      "mom5": -0.050105567703952913,
+      "mom20": -0.07053509683474601,
+      "mom1m": -0.0883680414301673,
+      "mom3m": -0.08717778817901622,
+      "vol20": 0.2767461445964788
+    },
+    "exposure": {
+      "base": 0.18,
+      "after_stress": 0.18,
+      "stress_baseline": 0.18,
+      "final": 0.18,
+      "stress_level": 1,
+      "fast_signal": -0.0026323359915755296,
+      "recovery": {
+        "mode": "shadow",
+        "candidate": 0.18,
+        "recovery_rung": 0,
+        "recovery_anchor": null,
+        "confirmed": false,
+        "confirmation_count": 0,
+        "shock": false,
+        "rebound_20d": 0.0,
+        "return_5d": -0.008439574812151962,
+        "return_10d": -0.006893611582850956,
+        "vol_easing": true
+      }
+    }
+  },
+  "meta": {
+    "start_date": "2020-01-01",
+    "generated_at": "2026-12-15T22:29:23.922596",
+    "git_revision": "97c9809a4fa17af3cb6460f96af6d90a45af5511",
+    "data_as_of": {
+      "primary_index": "2026-12-15",
+      "secondary_index": null,
+      "universe_latest_min": "2026-12-15",
+      "universe_latest_max": "2026-12-15",
+      "target_securities": {
+        "PG": "2026-12-15",
+        "HD": "2026-12-15",
+        "V": "2026-12-15",
+        "DHR": "2026-12-15",
+        "MA": "2026-12-15",
+        "WMT": "2026-12-15"
+      }
+    },
+    "max_security_weight": 0.3,
+    "target_turnover_cap": 0.25,
+    "stress_recovery_mode": "shadow"
+  }
+}
