@@ -388,8 +388,8 @@
   },
   "meta": {
     "start_date": "2026-01-01",
-    "generated_at": "2026-12-15T18:40:42.157488",
-    "git_revision": "7189f15acf6d0b2e0211d8d569ab2148040e3cea",
+    "generated_at": "2026-12-16T10:07:06.224661",
+    "git_revision": "c704f9862d4af467d766dca0fd99814ea427fa07",
     "data_as_of": {
       "primary_index": "2026-12-15",
       "secondary_index": "2026-12-15",
@@ -434,28 +434,24 @@
     "stress_recovery_mode": "shadow",
     "market_inputs": {
       "source": "private_kis_store",
-      "data_commit": "c18f504362d3ea4d78460d631cc501688f87d513",
-      "manifest_sha256": "b8dc3cf6a7464b6091ff8f7a5c73e342cf5b36b3f33a738ca4c2049960fef992",
+      "data_commit": "64c153b686a3b60ace833417f2f4d9abd36cb1c4",
+      "manifest_sha256": "8864eeebda7d111897c0ccdd65f9bfe2d8a0a875d99d27b297a4dd16a141b5d1",
       "price_date": "2026-12-15",
       "decision_date": "2026-12-16",
-      "input_table_sha256": "1f70e81ef83468e52cd7eceedf1992070e08918e3085ff6af62d1a0099c3a60a",
-      "universe_membership_sha256": "b2ca5ef9a28fa7629f3a5a009d178ade34be78170a3b3891da4086677e730bb5",
-      "full_current_input_count": 3905,
+      "input_table_sha256": "03860d23e143e965657110f2a44500cdcd16b54b070df25de12e3fbfc0ec3765",
+      "universe_membership_sha256": "509982f27e0446b744abb286e51a02762b2dc6685794106c993b31f03eb4a241",
+      "full_current_input_count": 3901,
       "strategy_input_count": 3347,
       "order_blocked_tickers": [
         "001527",
-        "0117L0",
         "0123S0",
-        "473000",
-        "473290",
-        "474490",
-        "488980"
+        "473290"
       ],
       "exclusion_counts": {
-        "existing_universe_rule": 318,
+        "existing_universe_rule": 316,
         "listing_history_below_120_sessions": 119,
         "confirmed_nontrading_on_price_date": 117,
-        "confirmed_delisted": 4
+        "confirmed_delisted": 2
       },
       "signal_price_basis": "adjusted",
       "execution_price_basis": "raw",
