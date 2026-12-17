@@ -1,0 +1,471 @@
+{
+  "signal_date": "2026-12-16",
+  "strategy": "multi_allocator_plus_safe_etf_kqm",
+  "signal_mode": "eod_fixed",
+  "targets": {
+    "305720": 0.15126983095907903,
+    "069510": 0.010101312887033897,
+    "488770": 0.0043118347058873595,
+    "469830": 0.0031227169550815934,
+    "208640": 0.001880711814592626,
+    "150900": 0.0014613332760548224,
+    "170790": 0.0012049662480739737,
+    "004310": 0.000862718184437415,
+    "232080": 0.0007906961285791316,
+    "0148J0": 0.0006488612823796898,
+    "423160": 0.0006251842691805702,
+    "499660": 0.0006161488763216972,
+    "396500": 0.0005532000854881658,
+    "0167A0": 0.0005324329896271884,
+    "481050": 0.0005197671637475483,
+    "229200": 0.0005174099841107365,
+    "459580": 0.0005172175541629412,
+    "475630": 0.00017136713145935443,
+    "0043B0": 0.0001092941910649837,
+    "033780": 2.1656708929653307e-05,
+    "089860": 1.8672895699345518e-05,
+    "011200": 1.8167572490986943e-05,
+    "086790": 1.705265303127516e-05,
+    "068270": 1.7044632027967883e-05,
+    "090430": 1.4854898125080712e-05,
+    "105560": 1.4512668650636807e-05,
+    "003490": 1.38856935587845e-05,
+    "078930": 1.3699873648832537e-05,
+    "005830": 1.255287017589164e-05,
+    "114800": 1.2305555907250535e-05,
+    "251340": 8.589291391599721e-06,
+    "__CASH__": 0.82
+  },
+  "ref_prices": {
+    "305720": 13390.0,
+    "069510": 26800.0,
+    "488770": 102720.0,
+    "469830": 53625.0,
+    "208640": 3380.0,
+    "150900": 10130.0,
+    "170790": 19490.0,
+    "004310": 7810.0,
+    "232080": 11930.0,
+    "0148J0": 9790.0,
+    "423160": 110820.0,
+    "499660": 1001960.0,
+    "396500": 25040.0,
+    "0167A0": 12050.0,
+    "481050": 1023170.0,
+    "229200": 11710.0,
+    "459580": 1074715.0,
+    "475630": 1068240.0,
+    "0043B0": 102195.0,
+    "033780": 162000.0,
+    "089860": 58200.0,
+    "011200": 22650.0,
+    "086790": 106300.0,
+    "068270": 212500.0,
+    "090430": 138900.0,
+    "105560": 135700.0,
+    "003490": 30550.0,
+    "078930": 73200.0,
+    "005830": 156500.0,
+    "114800": 1315.0,
+    "251340": 2655.0
+  },
+  "style_attribution": {
+    "signal_date": "2026-12-16",
+    "style_context": {
+      "small_close": 732.52,
+      "large_close": 5039.69,
+      "small_ret20": 0.10517342828261489,
+      "small_ret60": -0.10905154589019428,
+      "large_ret20": -0.005476137852643559,
+      "large_ret60": -0.24953353555479119,
+      "relative_ret20": 0.11064956613525845,
+      "relative_ret60": 0.1404819896645969,
+      "small_ma60": 751.1,
+      "large_ma60": 5677.241999999999,
+      "large_trend": false,
+      "small_bear": true,
+      "small_underperform": false,
+      "small_underperform_severe": false
+    },
+    "strategy_weights": {
+      "etf_defensive_safe": 0.5282587041687565,
+      "kqm_small_cap_v22_short": 0.269773973134994,
+      "k200_trend_sleeve": 0.056820973496069606,
+      "kqm": 0.05142821354610315,
+      "hybrid_portfolio_v2_4": 0.037837054905575075,
+      "kqm_small_cap_v22": 0.030226026865005973,
+      "k200_mean_rev": 0.0256550538834956
+    },
+    "target_style_sums": {
+      "index_etf": 0.15179954649909702,
+      "small_cap": 0.01807687545370828,
+      "unknown": 0.01012357804719473
+    },
+    "cash_weight": 0.82,
+    "targets": [
+      {
+        "ticker": "305720",
+        "weight": 0.15126983095907903,
+        "style": "index_etf",
+        "price": 13390.0,
+        "market_cap": null,
+        "avg_value20": 45046512845.25
+      },
+      {
+        "ticker": "069510",
+        "weight": 0.010101312887033897,
+        "style": "small_cap",
+        "price": 26800.0,
+        "market_cap": null,
+        "avg_value20": 3237026903.75
+      },
+      {
+        "ticker": "488770",
+        "weight": 0.0043118347058873595,
+        "style": "unknown",
+        "price": 102720.0,
+        "market_cap": null,
+        "avg_value20": 75807384827.85
+      },
+      {
+        "ticker": "469830",
+        "weight": 0.0031227169550815934,
+        "style": "unknown",
+        "price": 53625.0,
+        "market_cap": null,
+        "avg_value20": 10691540499.6
+      },
+      {
+        "ticker": "208640",
+        "weight": 0.001880711814592626,
+        "style": "small_cap",
+        "price": 3380.0,
+        "market_cap": null,
+        "avg_value20": 1262425777.2
+      },
+      {
+        "ticker": "150900",
+        "weight": 0.0014613332760548224,
+        "style": "small_cap",
+        "price": 10130.0,
+        "market_cap": null,
+        "avg_value20": 22394817932.5
+      },
+      {
+        "ticker": "170790",
+        "weight": 0.0012049662480739737,
+        "style": "small_cap",
+        "price": 19490.0,
+        "market_cap": null,
+        "avg_value20": 7539535752.25
+      },
+      {
+        "ticker": "004310",
+        "weight": 0.000862718184437415,
+        "style": "small_cap",
+        "price": 7810.0,
+        "market_cap": null,
+        "avg_value20": 21148289365.25
+      },
+      {
+        "ticker": "232080",
+        "weight": 0.0007906961285791316,
+        "style": "small_cap",
+        "price": 11930.0,
+        "market_cap": null,
+        "avg_value20": 120694346237.75
+      },
+      {
+        "ticker": "0148J0",
+        "weight": 0.0006488612823796898,
+        "style": "small_cap",
+        "price": 9790.0,
+        "market_cap": null,
+        "avg_value20": 104831530540.9
+      },
+      {
+        "ticker": "423160",
+        "weight": 0.0006251842691805702,
+        "style": "unknown",
+        "price": 110820.0,
+        "market_cap": null,
+        "avg_value20": 16900008286.5
+      },
+      {
+        "ticker": "499660",
+        "weight": 0.0006161488763216972,
+        "style": "unknown",
+        "price": 1001960.0,
+        "market_cap": null,
+        "avg_value20": 9104432362.9
+      },
+      {
+        "ticker": "396500",
+        "weight": 0.0005532000854881658,
+        "style": "small_cap",
+        "price": 25040.0,
+        "market_cap": null,
+        "avg_value20": 286030146138.65
+      },
+      {
+        "ticker": "0167A0",
+        "weight": 0.0005324329896271884,
+        "style": "small_cap",
+        "price": 12050.0,
+        "market_cap": null,
+        "avg_value20": 198149278784.8
+      },
+      {
+        "ticker": "481050",
+        "weight": 0.0005197671637475483,
+        "style": "unknown",
+        "price": 1023170.0,
+        "market_cap": null,
+        "avg_value20": 35895367928.85
+      },
+      {
+        "ticker": "229200",
+        "weight": 0.0005174099841107365,
+        "style": "index_etf",
+        "price": 11710.0,
+        "market_cap": null,
+        "avg_value20": 603408508843.4
+      },
+      {
+        "ticker": "459580",
+        "weight": 0.0005172175541629412,
+        "style": "unknown",
+        "price": 1074715.0,
+        "market_cap": null,
+        "avg_value20": 330789060538.25
+      },
+      {
+        "ticker": "475630",
+        "weight": 0.00017136713145935443,
+        "style": "unknown",
+        "price": 1068240.0,
+        "market_cap": null,
+        "avg_value20": 29251718905.05
+      },
+      {
+        "ticker": "0043B0",
+        "weight": 0.0001092941910649837,
+        "style": "unknown",
+        "price": 102195.0,
+        "market_cap": null,
+        "avg_value20": 18270653224.15
+      },
+      {
+        "ticker": "033780",
+        "weight": 2.1656708929653307e-05,
+        "style": "unknown",
+        "price": 162000.0,
+        "market_cap": null,
+        "avg_value20": 60147671159.2
+      },
+      {
+        "ticker": "089860",
+        "weight": 1.8672895699345518e-05,
+        "style": "unknown",
+        "price": 58200.0,
+        "market_cap": null,
+        "avg_value20": 7856686512.5
+      },
+      {
+        "ticker": "011200",
+        "weight": 1.8167572490986943e-05,
+        "style": "small_cap",
+        "price": 22650.0,
+        "market_cap": null,
+        "avg_value20": 27571192057.5
+      },
+      {
+        "ticker": "086790",
+        "weight": 1.705265303127516e-05,
+        "style": "unknown",
+        "price": 106300.0,
+        "market_cap": null,
+        "avg_value20": 109230618575.65
+      },
+      {
+        "ticker": "068270",
+        "weight": 1.7044632027967883e-05,
+        "style": "unknown",
+        "price": 212500.0,
+        "market_cap": null,
+        "avg_value20": 110675525450.0
+      },
+      {
+        "ticker": "090430",
+        "weight": 1.4854898125080712e-05,
+        "style": "unknown",
+        "price": 138900.0,
+        "market_cap": null,
+        "avg_value20": 31449362564.3
+      },
+      {
+        "ticker": "105560",
+        "weight": 1.4512668650636807e-05,
+        "style": "unknown",
+        "price": 135700.0,
+        "market_cap": null,
+        "avg_value20": 141864312594.25
+      },
+      {
+        "ticker": "003490",
+        "weight": 1.38856935587845e-05,
+        "style": "small_cap",
+        "price": 30550.0,
+        "market_cap": null,
+        "avg_value20": 70946484850.0
+      },
+      {
+        "ticker": "078930",
+        "weight": 1.3699873648832537e-05,
+        "style": "unknown",
+        "price": 73200.0,
+        "market_cap": null,
+        "avg_value20": 38699351417.8
+      },
+      {
+        "ticker": "005830",
+        "weight": 1.255287017589164e-05,
+        "style": "unknown",
+        "price": 156500.0,
+        "market_cap": null,
+        "avg_value20": 40329783728.45
+      },
+      {
+        "ticker": "114800",
+        "weight": 1.2305555907250535e-05,
+        "style": "index_etf",
+        "price": 1315.0,
+        "market_cap": null,
+        "avg_value20": 1334012282858.7
+      },
+      {
+        "ticker": "251340",
+        "weight": 8.589291391599721e-06,
+        "style": "small_cap",
+        "price": 2655.0,
+        "market_cap": null,
+        "avg_value20": 195660100181.25
+      }
+    ]
+  },
+  "decision_context": {
+    "signal_date": "2026-12-16",
+    "regime": {
+      "close": 0.972044090880666,
+      "ma60": 1.0558371515672536,
+      "mom5": -0.02163006265253642,
+      "mom20": 0.03585011622851386,
+      "mom1m": 0.05636409606834203,
+      "mom3m": -0.19139934827149319,
+      "vol20": 0.5570751188915166
+    },
+    "exposure": {
+      "base": 0.27999999999999997,
+      "after_stress": 0.18,
+      "stress_baseline": 0.18,
+      "final": 0.18,
+      "stress_level": 2,
+      "fast_signal": 0.01724204981125399,
+      "recovery": {
+        "mode": "shadow",
+        "candidate": 0.18,
+        "recovery_rung": 0,
+        "recovery_anchor": 0.18,
+        "confirmed": false,
+        "confirmation_count": 0,
+        "shock": false,
+        "rebound_20d": 0.0264514506376059,
+        "return_5d": 0.0034569558153607627,
+        "return_10d": 0.008454622205658735,
+        "vol_easing": false
+      }
+    }
+  },
+  "meta": {
+    "start_date": "2026-01-01",
+    "generated_at": "2026-12-17T02:30:31.377295",
+    "git_revision": "9a1da3f0c87355b96d012d647a8ab4c846c4a2e6",
+    "data_as_of": {
+      "primary_index": "2026-12-16",
+      "secondary_index": "2026-12-16",
+      "universe_latest_min": "2026-12-16",
+      "universe_latest_max": "2026-12-16",
+      "target_securities": {
+        "305720": "2026-12-16",
+        "069510": "2026-12-16",
+        "488770": "2026-12-16",
+        "469830": "2026-12-16",
+        "208640": "2026-12-16",
+        "150900": "2026-12-16",
+        "170790": "2026-12-16",
+        "004310": "2026-12-16",
+        "232080": "2026-12-16",
+        "0148J0": "2026-12-16",
+        "423160": "2026-12-16",
+        "499660": "2026-12-16",
+        "396500": "2026-12-16",
+        "0167A0": "2026-12-16",
+        "481050": "2026-12-16",
+        "229200": "2026-12-16",
+        "459580": "2026-12-16",
+        "475630": "2026-12-16",
+        "0043B0": "2026-12-16",
+        "033780": "2026-12-16",
+        "089860": "2026-12-16",
+        "011200": "2026-12-16",
+        "086790": "2026-12-16",
+        "068270": "2026-12-16",
+        "090430": "2026-12-16",
+        "105560": "2026-12-16",
+        "003490": "2026-12-16",
+        "078930": "2026-12-16",
+        "005830": "2026-12-16",
+        "114800": "2026-12-16",
+        "251340": "2026-12-16"
+      }
+    },
+    "max_security_weight": 0.3,
+    "target_turnover_cap": 0.25,
+    "stress_recovery_mode": "shadow",
+    "market_inputs": {
+      "source": "private_kis_store",
+      "data_commit": "b5d542bcc55e244a8761fa73ae5b8f5b3a2f00c6",
+      "manifest_sha256": "992a360d21b7e86c1518174280e9ecf8d8c2a935ba09242f1bb17141f6e966dd",
+      "price_date": "2026-12-16",
+      "decision_date": "2026-12-17",
+      "input_table_sha256": "a19d8a1ba52f18ba34f9130dd97ea955f52c4d38d3907668fb02dc8191945945",
+      "universe_membership_sha256": "509982f27e0446b744abb286e51a02762b2dc6685794106c993b31f03eb4a241",
+      "full_current_input_count": 3901,
+      "strategy_input_count": 3348,
+      "order_blocked_tickers": [
+        "001527",
+        "0123S0",
+        "473290"
+      ],
+      "exclusion_counts": {
+        "existing_universe_rule": 316,
+        "listing_history_below_120_sessions": 120,
+        "confirmed_nontrading_on_price_date": 115,
+        "confirmed_delisted": 2
+      },
+      "signal_price_basis": "adjusted",
+      "execution_price_basis": "raw",
+      "index_source": "kis_actual_indices",
+      "market_cap_policy": "unavailable_no_synthetic_fill_existing_price_style_fallback",
+      "historical_survivorship_certified": false,
+      "etf_multiplier_classification": "name_screen_only"
+    },
+    "signal_path_version": "kr-signal-repair-v1",
+    "market": "kr",
+    "allocation_policy": "legacy",
+    "max_total_exposure": 1.0,
+    "buy_blocked_tickers": [
+      "305720"
+    ]
+  }
+}
