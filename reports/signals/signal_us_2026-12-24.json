@@ -3,13 +3,13 @@
   "strategy": "multi_allocator_plus_safe_etf_kqm",
   "signal_mode": "eod_fixed",
   "targets": {
-    "PG": 0.08428925762796258,
-    "V": 0.05492403454418883,
-    "HD": 0.053335895465389915,
-    "DHR": 0.04906742550097222,
-    "IBM": 0.012862020112356154,
-    "MCD": 0.012805093038498982,
-    "CSCO": 0.01271627371063134,
+    "PG": 0.0842892586370104,
+    "V": 0.054924035201698196,
+    "HD": 0.053335896103887274,
+    "DHR": 0.04906742608837066,
+    "IBM": 0.012862019143114219,
+    "MCD": 0.012805092073546893,
+    "CSCO": 0.012716272752372401,
     "__CASH__": 0.72
   },
   "ref_prices": {
@@ -25,22 +25,22 @@
     "signal_date": "2026-12-24",
     "style_context": {},
     "strategy_weights": {
-      "etf_defensive_safe": 0.4473449044444111,
-      "kqm_small_cap_v22_short": 0.23809975505506595,
-      "k200_trend_sleeve": 0.09908630161345477,
-      "kqm": 0.08281820675139605,
-      "hybrid_portfolio_v2_4": 0.060819631493963806,
-      "kqm_small_cap_v22": 0.037150995076999156,
-      "k200_mean_rev": 0.03468020556470916
+      "etf_defensive_safe": 0.4473448961704386,
+      "kqm_small_cap_v22_short": 0.2380997499615,
+      "k200_trend_sleeve": 0.09908629211367298,
+      "kqm": 0.08281824233645779,
+      "hybrid_portfolio_v2_4": 0.06081962566295367,
+      "kqm_small_cap_v22": 0.03715099151519151,
+      "k200_mean_rev": 0.03468020223978553
     },
     "target_style_sums": {
-      "small_cap": 0.27999999999999997
+      "small_cap": 0.2800000000000001
     },
     "cash_weight": 0.72,
     "targets": [
       {
         "ticker": "PG",
-        "weight": 0.08428925762796258,
+        "weight": 0.0842892586370104,
         "style": "small_cap",
         "price": 176.49000549316406,
         "market_cap": null,
@@ -48,7 +48,7 @@
       },
       {
         "ticker": "V",
-        "weight": 0.05492403454418883,
+        "weight": 0.054924035201698196,
         "style": "small_cap",
         "price": 447.4100036621094,
         "market_cap": null,
@@ -56,7 +56,7 @@
       },
       {
         "ticker": "HD",
-        "weight": 0.053335895465389915,
+        "weight": 0.053335896103887274,
         "style": "small_cap",
         "price": 332.3999938964844,
         "market_cap": null,
@@ -64,7 +64,7 @@
       },
       {
         "ticker": "DHR",
-        "weight": 0.04906742550097222,
+        "weight": 0.04906742608837066,
         "style": "small_cap",
         "price": 239.49000549316406,
         "market_cap": null,
@@ -72,7 +72,7 @@
       },
       {
         "ticker": "IBM",
-        "weight": 0.012862020112356154,
+        "weight": 0.012862019143114219,
         "style": "small_cap",
         "price": 284.5299987792969,
         "market_cap": null,
@@ -80,7 +80,7 @@
       },
       {
         "ticker": "MCD",
-        "weight": 0.012805093038498982,
+        "weight": 0.012805092073546893,
         "style": "small_cap",
         "price": 287.0299987792969,
         "market_cap": null,
@@ -88,7 +88,7 @@
       },
       {
         "ticker": "CSCO",
-        "weight": 0.01271627371063134,
+        "weight": 0.012716272752372401,
         "style": "small_cap",
         "price": 133.22999572753906,
         "market_cap": null,
@@ -113,7 +113,7 @@
       "stress_baseline": 0.33,
       "final": 0.33,
       "stress_level": 1,
-      "fast_signal": -0.0022823873842435782,
+      "fast_signal": -0.002282375987711971,
       "recovery": {
         "mode": "shadow",
         "candidate": 0.33,
@@ -122,17 +122,17 @@
         "confirmed": false,
         "confirmation_count": 0,
         "shock": false,
-        "rebound_20d": 0.006986373162714221,
-        "return_5d": 0.005111133611811258,
-        "return_10d": 0.0024925297971267746,
+        "rebound_20d": 0.006986373214125763,
+        "return_5d": 0.005111130168546696,
+        "return_10d": 0.002492530546382987,
         "vol_easing": true
       }
     }
   },
   "meta": {
     "start_date": "2020-01-01",
-    "generated_at": "2026-12-25T09:46:25.679321",
-    "git_revision": "2e9614af3df3e1b3de7591bba1571bc475e8157e",
+    "generated_at": "2026-12-26T09:18:59.289850",
+    "git_revision": "8b818037e7ee26828cf30c2f73b55615a7e7a3a4",
     "data_as_of": {
       "primary_index": "2026-12-24",
       "secondary_index": null,
