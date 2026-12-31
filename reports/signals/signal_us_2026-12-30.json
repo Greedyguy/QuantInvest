@@ -1,0 +1,177 @@
+{
+  "signal_date": "2026-12-30",
+  "strategy": "multi_allocator_plus_safe_etf_kqm",
+  "signal_mode": "eod_fixed",
+  "targets": {
+    "IBM": 0.05409812637655565,
+    "CSCO": 0.05396244305111811,
+    "GE": 0.04052637738994236,
+    "AVGO": 0.02623414233558562,
+    "PG": 0.019417076827737464,
+    "MCD": 0.016153762945282032,
+    "V": 0.012652433162254187,
+    "HD": 0.012286585610929443,
+    "DHR": 0.011303290567546686,
+    "__CASH__": 0.7533657617330485
+  },
+  "ref_prices": {
+    "IBM": 285.5899963378906,
+    "CSCO": 137.3800048828125,
+    "GE": 351.42999267578125,
+    "AVGO": 393.69000244140625,
+    "PG": 173.85000610351562,
+    "MCD": 288.7200012207031,
+    "V": 443.1099853515625,
+    "HD": 324.489990234375,
+    "DHR": 237.22999572753906
+  },
+  "style_attribution": {
+    "signal_date": "2026-12-30",
+    "style_context": {},
+    "strategy_weights": {
+      "etf_defensive_safe": 0.3948546819462752,
+      "kqm_small_cap_v22_short": 0.3265306161423223,
+      "k200_trend_sleeve": 0.08700030877884926,
+      "kqm": 0.07430805209045112,
+      "hybrid_portfolio_v2_4": 0.05314570084981893,
+      "kqm_small_cap_v22": 0.033710532119686006,
+      "k200_mean_rev": 0.030450108072597234
+    },
+    "target_style_sums": {
+      "small_cap": 0.24663423826695158
+    },
+    "cash_weight": 0.7533657617330485,
+    "targets": [
+      {
+        "ticker": "IBM",
+        "weight": 0.05409812637655565,
+        "style": "small_cap",
+        "price": 285.5899963378906,
+        "market_cap": null,
+        "avg_value20": 1838247808.209076
+      },
+      {
+        "ticker": "CSCO",
+        "weight": 0.05396244305111811,
+        "style": "small_cap",
+        "price": 137.3800048828125,
+        "market_cap": null,
+        "avg_value20": 3813499976.24115
+      },
+      {
+        "ticker": "GE",
+        "weight": 0.04052637738994236,
+        "style": "small_cap",
+        "price": 351.42999267578125,
+        "market_cap": null,
+        "avg_value20": 1506958309.4218445
+      },
+      {
+        "ticker": "AVGO",
+        "weight": 0.02623414233558562,
+        "style": "small_cap",
+        "price": 393.69000244140625,
+        "market_cap": null,
+        "avg_value20": 11555172352.41394
+      },
+      {
+        "ticker": "PG",
+        "weight": 0.019417076827737464,
+        "style": "small_cap",
+        "price": 173.85000610351562,
+        "market_cap": null,
+        "avg_value20": 1477307538.8041687
+      },
+      {
+        "ticker": "MCD",
+        "weight": 0.016153762945282032,
+        "style": "small_cap",
+        "price": 288.7200012207031,
+        "market_cap": null,
+        "avg_value20": 1071902089.8820496
+      },
+      {
+        "ticker": "V",
+        "weight": 0.012652433162254187,
+        "style": "small_cap",
+        "price": 443.1099853515625,
+        "market_cap": null,
+        "avg_value20": 2419366171.7507935
+      },
+      {
+        "ticker": "HD",
+        "weight": 0.012286585610929443,
+        "style": "small_cap",
+        "price": 324.489990234375,
+        "market_cap": null,
+        "avg_value20": 1272241544.0820312
+      },
+      {
+        "ticker": "DHR",
+        "weight": 0.011303290567546686,
+        "style": "small_cap",
+        "price": 237.22999572753906,
+        "market_cap": null,
+        "avg_value20": 666152014.7975922
+      }
+    ]
+  },
+  "decision_context": {
+    "signal_date": "2026-12-30",
+    "regime": {
+      "close": 7331.43994140625,
+      "ma60": 7449.293326822916,
+      "mom5": 0.001827000494481812,
+      "mom20": -0.009826889061199773,
+      "mom1m": -0.0018094659841602079,
+      "mom3m": -0.04183472817525369,
+      "vol20": 0.20380576991452737
+    },
+    "exposure": {
+      "base": 0.4,
+      "after_stress": 0.264,
+      "stress_baseline": 0.264,
+      "final": 0.264,
+      "stress_level": 1,
+      "fast_signal": -0.0002893288962070306,
+      "recovery": {
+        "mode": "shadow",
+        "candidate": 0.264,
+        "recovery_rung": 0,
+        "recovery_anchor": null,
+        "confirmed": false,
+        "confirmation_count": 0,
+        "shock": false,
+        "rebound_20d": 0.006929991703768845,
+        "return_5d": 0.0019316014609493948,
+        "return_10d": 0.006929991703768845,
+        "vol_easing": true
+      }
+    }
+  },
+  "meta": {
+    "start_date": "2020-01-01",
+    "generated_at": "2026-12-31T10:02:22.021332",
+    "git_revision": "ee1626c1efe13fbf907525b94437643e70377bb9",
+    "data_as_of": {
+      "primary_index": "2026-12-30",
+      "secondary_index": null,
+      "universe_latest_min": "2026-12-30",
+      "universe_latest_max": "2026-12-30",
+      "target_securities": {
+        "IBM": "2026-12-30",
+        "CSCO": "2026-12-30",
+        "GE": "2026-12-30",
+        "AVGO": "2026-12-30",
+        "PG": "2026-12-30",
+        "MCD": "2026-12-30",
+        "V": "2026-12-30",
+        "HD": "2026-12-30",
+        "DHR": "2026-12-30"
+      }
+    },
+    "max_security_weight": 0.3,
+    "target_turnover_cap": 0.25,
+    "stress_recovery_mode": "shadow"
+  }
+}
