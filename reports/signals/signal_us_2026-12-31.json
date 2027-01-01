@@ -1,0 +1,133 @@
+{
+  "signal_date": "2026-12-31",
+  "strategy": "multi_allocator_plus_safe_etf_kqm",
+  "signal_mode": "eod_fixed",
+  "targets": {
+    "CSCO": 0.05945649231400538,
+    "IBM": 0.058453426112715104,
+    "GE": 0.05431094751929948,
+    "AVGO": 0.0350587833355101,
+    "MCD": 0.006720350718469955,
+    "__CASH__": 0.786
+  },
+  "ref_prices": {
+    "CSCO": 134.30999755859375,
+    "IBM": 279.2200012207031,
+    "GE": 340.9599914550781,
+    "AVGO": 386.8500061035156,
+    "MCD": 288.54998779296875
+  },
+  "style_attribution": {
+    "signal_date": "2026-12-31",
+    "style_context": {},
+    "strategy_weights": {
+      "etf_defensive_safe": 0.39725419478554097,
+      "kqm_small_cap_v22_short": 0.3219132233861872,
+      "k200_trend_sleeve": 0.08864128495916883,
+      "kqm": 0.07316211489655645,
+      "hybrid_portfolio_v2_4": 0.054294676910041965,
+      "kqm_small_cap_v22": 0.03371005532679549,
+      "k200_mean_rev": 0.031024449735709083
+    },
+    "target_style_sums": {
+      "small_cap": 0.21400000000000002
+    },
+    "cash_weight": 0.786,
+    "targets": [
+      {
+        "ticker": "CSCO",
+        "weight": 0.05945649231400538,
+        "style": "small_cap",
+        "price": 134.30999755859375,
+        "market_cap": null,
+        "avg_value20": 3880054922.7209473
+      },
+      {
+        "ticker": "IBM",
+        "weight": 0.058453426112715104,
+        "style": "small_cap",
+        "price": 279.2200012207031,
+        "market_cap": null,
+        "avg_value20": 1830896326.534729
+      },
+      {
+        "ticker": "GE",
+        "weight": 0.05431094751929948,
+        "style": "small_cap",
+        "price": 340.9599914550781,
+        "market_cap": null,
+        "avg_value20": 1517482357.28714
+      },
+      {
+        "ticker": "AVGO",
+        "weight": 0.0350587833355101,
+        "style": "small_cap",
+        "price": 386.8500061035156,
+        "market_cap": null,
+        "avg_value20": 11528580752.830658
+      },
+      {
+        "ticker": "MCD",
+        "weight": 0.006720350718469955,
+        "style": "small_cap",
+        "price": 288.54998779296875,
+        "market_cap": null,
+        "avg_value20": 1031339320.2398682
+      }
+    ]
+  },
+  "decision_context": {
+    "signal_date": "2026-12-31",
+    "regime": {
+      "close": 7265.60986328125,
+      "ma60": 7440.071321614583,
+      "mom5": -0.015291861019539055,
+      "mom20": -0.018327947760160113,
+      "mom1m": -0.018717799137709656,
+      "mom3m": -0.0522849978568094,
+      "vol20": 0.2060597561691703
+    },
+    "exposure": {
+      "base": 0.4,
+      "after_stress": 0.264,
+      "stress_baseline": 0.264,
+      "final": 0.264,
+      "stress_level": 1,
+      "fast_signal": -0.0013335273810755055,
+      "recovery": {
+        "mode": "shadow",
+        "candidate": 0.264,
+        "recovery_rung": 0,
+        "recovery_anchor": null,
+        "confirmed": false,
+        "confirmation_count": 0,
+        "shock": false,
+        "rebound_20d": 0.0048961791963806345,
+        "return_5d": -0.0005922136963344427,
+        "return_10d": 0.004199291648026682,
+        "vol_easing": false
+      }
+    }
+  },
+  "meta": {
+    "start_date": "2020-01-01",
+    "generated_at": "2027-01-01T10:33:08.723882",
+    "git_revision": "c6f83ebf04255cda574d0d0dca56976fadef13fd",
+    "data_as_of": {
+      "primary_index": "2026-12-31",
+      "secondary_index": null,
+      "universe_latest_min": "2026-12-31",
+      "universe_latest_max": "2026-12-31",
+      "target_securities": {
+        "CSCO": "2026-12-31",
+        "IBM": "2026-12-31",
+        "GE": "2026-12-31",
+        "AVGO": "2026-12-31",
+        "MCD": "2026-12-31"
+      }
+    },
+    "max_security_weight": 0.3,
+    "target_turnover_cap": 0.25,
+    "stress_recovery_mode": "shadow"
+  }
+}
