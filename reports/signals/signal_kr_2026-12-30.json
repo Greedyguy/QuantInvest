@@ -378,8 +378,8 @@
   },
   "meta": {
     "start_date": "2026-01-01",
-    "generated_at": "2026-12-31T02:37:33.239562",
-    "git_revision": "eadc35595d0d7093a2a7160034d905aade0ae0a8",
+    "generated_at": "2027-01-01T05:34:38.682865",
+    "git_revision": "b9b0da192221737216eebda06ad3042d67007bac",
     "data_as_of": {
       "primary_index": "2026-12-30",
       "secondary_index": "2026-12-30",
@@ -423,11 +423,11 @@
     "stress_recovery_mode": "shadow",
     "market_inputs": {
       "source": "private_kis_store",
-      "data_commit": "2ad67a943e264d9df477843c074252d86509da16",
-      "manifest_sha256": "652d72d7ba4d696d1fc651c54e2a5b45127caefa3db6efbd4dcc4c74927a2515",
+      "data_commit": "2e136352a0a94126e1155fefbd8c569fd1e1d7a8",
+      "manifest_sha256": "d2924a58a77bf114924ec713d3605f02a577fe260d9928b3bbc18a5927b92fce",
       "price_date": "2026-12-30",
-      "decision_date": "2026-12-31",
-      "input_table_sha256": "ce134d0b615211ce607aa787c4c6a7604d499755b730bc1dabe40af055408ac7",
+      "decision_date": "2027-01-01",
+      "input_table_sha256": "0e69623ad4c6f6fe3e915d9a9ee01428670e1a2df7963c8ea889b3ec0bf253b4",
       "universe_membership_sha256": "3f9c61f0d83ca2f56909f8d0f2b5b9fe1fc1ec8024226c9bdaf5f67f9cf49b23",
       "full_current_input_count": 3910,
       "strategy_input_count": 3352,
