@@ -3,11 +3,11 @@
   "strategy": "multi_allocator_plus_safe_etf_kqm",
   "signal_mode": "eod_fixed",
   "targets": {
-    "CSCO": 0.05945649231400538,
-    "IBM": 0.058453426112715104,
-    "GE": 0.05431094751929948,
-    "AVGO": 0.0350587833355101,
-    "MCD": 0.006720350718469955,
+    "CSCO": 0.05945649217368644,
+    "IBM": 0.05845342597396851,
+    "GE": 0.05431094811065585,
+    "AVGO": 0.03505878371724225,
+    "MCD": 0.006720350024446953,
     "__CASH__": 0.786
   },
   "ref_prices": {
@@ -21,22 +21,22 @@
     "signal_date": "2026-12-31",
     "style_context": {},
     "strategy_weights": {
-      "etf_defensive_safe": 0.39725419478554097,
-      "kqm_small_cap_v22_short": 0.3219132233861872,
-      "k200_trend_sleeve": 0.08864128495916883,
-      "kqm": 0.07316211489655645,
-      "hybrid_portfolio_v2_4": 0.054294676910041965,
-      "kqm_small_cap_v22": 0.03371005532679549,
-      "k200_mean_rev": 0.031024449735709083
+      "etf_defensive_safe": 0.3972541892798452,
+      "kqm_small_cap_v22_short": 0.3219132178319027,
+      "k200_trend_sleeve": 0.08864127369009592,
+      "kqm": 0.07316215235793233,
+      "hybrid_portfolio_v2_4": 0.05429467000749455,
+      "kqm_small_cap_v22": 0.03371005104119571,
+      "k200_mean_rev": 0.031024445791533573
     },
     "target_style_sums": {
-      "small_cap": 0.21400000000000002
+      "small_cap": 0.214
     },
     "cash_weight": 0.786,
     "targets": [
       {
         "ticker": "CSCO",
-        "weight": 0.05945649231400538,
+        "weight": 0.05945649217368644,
         "style": "small_cap",
         "price": 134.30999755859375,
         "market_cap": null,
@@ -44,7 +44,7 @@
       },
       {
         "ticker": "IBM",
-        "weight": 0.058453426112715104,
+        "weight": 0.05845342597396851,
         "style": "small_cap",
         "price": 279.2200012207031,
         "market_cap": null,
@@ -52,7 +52,7 @@
       },
       {
         "ticker": "GE",
-        "weight": 0.05431094751929948,
+        "weight": 0.05431094811065585,
         "style": "small_cap",
         "price": 340.9599914550781,
         "market_cap": null,
@@ -60,7 +60,7 @@
       },
       {
         "ticker": "AVGO",
-        "weight": 0.0350587833355101,
+        "weight": 0.03505878371724225,
         "style": "small_cap",
         "price": 386.8500061035156,
         "market_cap": null,
@@ -68,7 +68,7 @@
       },
       {
         "ticker": "MCD",
-        "weight": 0.006720350718469955,
+        "weight": 0.006720350024446953,
         "style": "small_cap",
         "price": 288.54998779296875,
         "market_cap": null,
@@ -93,7 +93,7 @@
       "stress_baseline": 0.264,
       "final": 0.264,
       "stress_level": 1,
-      "fast_signal": -0.0013335273810755055,
+      "fast_signal": -0.001333528722522348,
       "recovery": {
         "mode": "shadow",
         "candidate": 0.264,
@@ -102,17 +102,17 @@
         "confirmed": false,
         "confirmation_count": 0,
         "shock": false,
-        "rebound_20d": 0.0048961791963806345,
-        "return_5d": -0.0005922136963344427,
-        "return_10d": 0.004199291648026682,
+        "rebound_20d": 0.004896179113531796,
+        "return_5d": -0.0005922151617263616,
+        "return_10d": 0.004199291013204931,
         "vol_easing": false
       }
     }
   },
   "meta": {
     "start_date": "2020-01-01",
-    "generated_at": "2027-01-01T10:33:08.723882",
-    "git_revision": "c6f83ebf04255cda574d0d0dca56976fadef13fd",
+    "generated_at": "2027-01-02T09:49:23.658902",
+    "git_revision": "152fd66e05f3022bb74c6ad792f20e80f7b6d587",
     "data_as_of": {
       "primary_index": "2026-12-31",
       "secondary_index": null,
